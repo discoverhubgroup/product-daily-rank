@@ -1,4 +1,4 @@
-## 2026.11.29 最佳产品🔝:portwatch-vi
+## 2026.11.30 最佳产品🔝:portwatch-vi
 
 <h2 style="margin-top: 30px;margin-bottom: 15px;font-weight: bold;border-bottom: 2px solid rgb(239, 112, 96);font-size: 1.3em;"><span style="display: none;"></span><span style="display: inline-block;background: rgb(239, 112, 96);color: rgb(255, 255, 255);padding: 3px 10px 1px;border-top-right-radius: 3px;border-top-left-radius: 3px;margin-right: 3px;">关注社区</span><span style="display: inline-block;vertical-align: bottom;border-bottom: 36px solid #efebe9;border-right: 20px solid transparent;"> </span></h2>
 
@@ -9,7 +9,7 @@
 - **喜欢分享&关注开源, +微信: open_github**
 
 
-<h2 style="margin-top: 30px;margin-bottom: 15px;font-weight: bold;border-bottom: 2px solid rgb(239, 112, 96);font-size: 1.3em;"><span style="display: none;"></span><span style="display: inline-block;background: rgb(239, 112, 96);color: rgb(255, 255, 255);padding: 3px 10px 1px;border-top-right-radius: 3px;border-top-left-radius: 3px;margin-right: 3px;">2026.11.28 日榜排行</span><span style="display: inline-block;vertical-align: bottom;border-bottom: 36px solid #efebe9;border-right: 20px solid transparent;"> </span></h2>
+<h2 style="margin-top: 30px;margin-bottom: 15px;font-weight: bold;border-bottom: 2px solid rgb(239, 112, 96);font-size: 1.3em;"><span style="display: none;"></span><span style="display: inline-block;background: rgb(239, 112, 96);color: rgb(255, 255, 255);padding: 3px 10px 1px;border-top-right-radius: 3px;border-top-left-radius: 3px;margin-right: 3px;">2026.11.29 日榜排行</span><span style="display: inline-block;vertical-align: bottom;border-bottom: 36px solid #efebe9;border-right: 20px solid transparent;"> </span></h2>
 
 | 排名        |  项目名      | 当前Star⭐       | 今日Star增长量   |
 |------------|------------|---------------|---------------- |
@@ -20,13 +20,13 @@
 | 5 |  [erkamyaman/rust-anything](https://github.com/erkamyaman/rust-anything)| 10.1k  | 🔺567 |
 | 6 |  [superdesigndev/treg](https://github.com/superdesigndev/treg)| 9.5k  | 🔺557 |
 | 7 |  [magnitudedev/magnitude](https://github.com/magnitudedev/magnitude)| 8.9k  | 🔺463 |
-| 8 |  [intel/intel-one-mono](https://github.com/intel/intel-one-mono)| 10.7k  | 🔺427 |
+| 8 |  [intel/intel-one-mono](https://github.com/intel/intel-one-mono)| 11.1k  | 🔺365 |
 | 9 |  [AFK-surf/xnulinux](https://github.com/AFK-surf/xnulinux)| 4.2k  | 🔺342 |
 | 10 |  [xcl-dev/xcl](https://github.com/xcl-dev/xcl)| 8.6k  | 🔺312 |
 
 **注**: 数据统计来源:https://discoverhub.cn/trend/github/rank?type=2
 
-<h2 style="margin-top: 30px;margin-bottom: 15px;font-weight: bold;border-bottom: 2px solid rgb(239, 112, 96);font-size: 1.3em;"><span style="display: none;"></span><span style="display: inline-block;background: rgb(239, 112, 96);color: rgb(255, 255, 255);padding: 3px 10px 1px;border-top-right-radius: 3px;border-top-left-radius: 3px;margin-right: 3px;">2026.11.28 日榜项目详情</span><span style="display: inline-block;vertical-align: bottom;border-bottom: 36px solid #efebe9;border-right: 20px solid transparent;"> </span></h2>
+<h2 style="margin-top: 30px;margin-bottom: 15px;font-weight: bold;border-bottom: 2px solid rgb(239, 112, 96);font-size: 1.3em;"><span style="display: none;"></span><span style="display: inline-block;background: rgb(239, 112, 96);color: rgb(255, 255, 255);padding: 3px 10px 1px;border-top-right-radius: 3px;border-top-left-radius: 3px;margin-right: 3px;">2026.11.29 日榜项目详情</span><span style="display: inline-block;vertical-align: bottom;border-bottom: 36px solid #efebe9;border-right: 20px solid transparent;"> </span></h2>
 
 ## 1.portwatch-vi 5.5k⭐
 - **产品地址**：[portwatch-vi.xyz](https://discoverhub.cn/product/detail/01M87WKJCC3BR7X504DRXV7CV5)
@@ -101,13 +101,13 @@
 - **近期趋势**：周增长: **982**⭐ (+12%)	 月增长: **2.3k**⭐ (+34%)
 - **主要语言**：[TypeScript](https://github.com/search?q=language:TypeScript&type=repositories)
 - **开源时间**：2026-06-12
-## 8.intel-one-mono 10.7k⭐
+## 8.intel-one-mono 11.1k⭐
 - **产品地址**：[https://github.com/intel/intel-one-mono](https://discoverhub.cn/product/detail/01M8D4TMN747DRS13RPZR51A7V)
 - **产品介绍**：Intel One Mono font repository
 - **产品外站**：[[github](https://github.com/intel/intel-one-mono)] 
 - **Github地址**：[https://github.com/intel/intel-one-mono](https://github.com/intel/intel-one-mono)
-- **Github数据**：star:**10.7k** watch:**74** fork:**348** pr:**15** issue:**53** release:**6**
-- **近期趋势**：周增长: **428**⭐ (+4%)
+- **Github数据**：star:**11.1k** watch:**76** fork:**350** pr:**15** issue:**53** release:**6**
+- **近期趋势**：周增长: **792**⭐ (+7%)	 月增长: **879**⭐ (+8%)
 - **开源时间**：2023-04-12
 ## 9.xnulinux 4.2k⭐
 - **产品地址**：[https://github.com/AFK-surf/xnulinux](https://discoverhub.cn/product/detail/01M87WKFARHA6XWDYAKW7W35AP)
@@ -136,7 +136,7 @@
 <center><span style="color: orangered">▲关注公众号"开源推荐官"，洞察Github开源社区动态</span><center>
 <br/>
 <center><span><img class="avatar-img " style="width:450px;height:250px;" src="http://photocdn.tv.sohu.com/img/q_mini/20250620/pic_org_bb5f9d1c-8551-4f8e-8719-b729a4e2e3e4.png" alt=""></span><center>
-"color: orangered">▲关注公众号"开源推荐官"，洞察Github开源社区动态</span><center>
+��众号"开源推荐官"，洞察Github开源社区动态</span><center>
 <br/>
 <center><span><img class="avatar-img " style="width:450px;height:250px;" src="http://photocdn.tv.sohu.com/img/q_mini/20250620/pic_org_bb5f9d1c-8551-4f8e-8719-b729a4e2e3e4.png" alt=""></span><center>
 分类**：[[开发工具](https://discoverhub.cn/category/01KH3ET0G8Z6J3NWA3660TBZ5Z)] [[工具与技能](https://discoverhub.cn/category/01KH3BSD8ZA385YR7B61S9KVQQ)] [[开发者工具](https://discoverhub.cn/category/01KH3EYBFZQCNH7QCKD46Z31QS)] [[编程助手](https://discoverhub.cn/category/01KF164G8S4BGCH5G8Y0GA48P0)] 
