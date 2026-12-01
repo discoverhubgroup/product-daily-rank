@@ -1,4 +1,4 @@
-## 2026.11.30 最佳产品🔝:portwatch-vi
+## 2026.12.01 最佳产品🔝:portwatch-vi
 
 <h2 style="margin-top: 30px;margin-bottom: 15px;font-weight: bold;border-bottom: 2px solid rgb(239, 112, 96);font-size: 1.3em;"><span style="display: none;"></span><span style="display: inline-block;background: rgb(239, 112, 96);color: rgb(255, 255, 255);padding: 3px 10px 1px;border-top-right-radius: 3px;border-top-left-radius: 3px;margin-right: 3px;">关注社区</span><span style="display: inline-block;vertical-align: bottom;border-bottom: 36px solid #efebe9;border-right: 20px solid transparent;"> </span></h2>
 
@@ -9,7 +9,7 @@
 - **喜欢分享&关注开源, +微信: open_github**
 
 
-<h2 style="margin-top: 30px;margin-bottom: 15px;font-weight: bold;border-bottom: 2px solid rgb(239, 112, 96);font-size: 1.3em;"><span style="display: none;"></span><span style="display: inline-block;background: rgb(239, 112, 96);color: rgb(255, 255, 255);padding: 3px 10px 1px;border-top-right-radius: 3px;border-top-left-radius: 3px;margin-right: 3px;">2026.11.29 日榜排行</span><span style="display: inline-block;vertical-align: bottom;border-bottom: 36px solid #efebe9;border-right: 20px solid transparent;"> </span></h2>
+<h2 style="margin-top: 30px;margin-bottom: 15px;font-weight: bold;border-bottom: 2px solid rgb(239, 112, 96);font-size: 1.3em;"><span style="display: none;"></span><span style="display: inline-block;background: rgb(239, 112, 96);color: rgb(255, 255, 255);padding: 3px 10px 1px;border-top-right-radius: 3px;border-top-left-radius: 3px;margin-right: 3px;">2026.11.30 日榜排行</span><span style="display: inline-block;vertical-align: bottom;border-bottom: 36px solid #efebe9;border-right: 20px solid transparent;"> </span></h2>
 
 | 排名        |  项目名      | 当前Star⭐       | 今日Star增长量   |
 |------------|------------|---------------|---------------- |
@@ -26,20 +26,24 @@
 
 **注**: 数据统计来源:https://discoverhub.cn/trend/github/rank?type=2
 
-<h2 style="margin-top: 30px;margin-bottom: 15px;font-weight: bold;border-bottom: 2px solid rgb(239, 112, 96);font-size: 1.3em;"><span style="display: none;"></span><span style="display: inline-block;background: rgb(239, 112, 96);color: rgb(255, 255, 255);padding: 3px 10px 1px;border-top-right-radius: 3px;border-top-left-radius: 3px;margin-right: 3px;">2026.11.29 日榜项目详情</span><span style="display: inline-block;vertical-align: bottom;border-bottom: 36px solid #efebe9;border-right: 20px solid transparent;"> </span></h2>
+<h2 style="margin-top: 30px;margin-bottom: 15px;font-weight: bold;border-bottom: 2px solid rgb(239, 112, 96);font-size: 1.3em;"><span style="display: none;"></span><span style="display: inline-block;background: rgb(239, 112, 96);color: rgb(255, 255, 255);padding: 3px 10px 1px;border-top-right-radius: 3px;border-top-left-radius: 3px;margin-right: 3px;">2026.11.30 日榜项目详情</span><span style="display: inline-block;vertical-align: bottom;border-bottom: 36px solid #efebe9;border-right: 20px solid transparent;"> </span></h2>
 
-## 1.portwatch-vi 5.5k⭐
+## 1.GTA6 PC移植进度实时追踪站:portwatch-vi 5.5k⭐
+![](https://discoverhub.cn/image/product/20261130/df4fa1c6-79dc-4b31-acc8-c35000343490.jpg)
 - **产品地址**：[portwatch-vi.xyz](https://discoverhub.cn/product/detail/01M87WKJCC3BR7X504DRXV7CV5)
-- **产品介绍**：Does GTA VI run on PC yet? A live tracker of community recompilation and emulation efforts, updated daily.
+- **产品介绍**：实时追踪社区重编译、模拟器开发进展，展示GTA6在PC平台运行的相关研究进度。
+- **产品分类**：[[学习社区](https://discoverhub.cn/category/01KH2STTVY3EQPG7FEF5GG4Z2W)] [[媒体](https://discoverhub.cn/category/01KH40KZRTMXWAVNK9QXA7HTB9)] [[生活指南](https://discoverhub.cn/category/01HMR5D4KWS9WQKVAS3Q46RZ19)] [[数据分析](https://discoverhub.cn/category/01KPGAMP6KETS89YKMNEGBPETA)] 
 - **产品外站**：[[github](https://github.com/4lwayz/portwatch-vi)] 
 - **Github地址**：[https://github.com/4lwayz/portwatch-vi](https://github.com/4lwayz/portwatch-vi)
 - **Github数据**：star:**5.5k** watch:**86** fork:**160** pr:**53** issue:**157** release:**0**
 - **近期趋势**： 周增长: **2.7k**⭐	 月增长: **2.7k**⭐
 - **主要语言**：[JavaScript](https://github.com/search?q=language:JavaScript&type=repositories)
 - **开源时间**：2026-11-22
-## 2.VIctory 13.2k⭐
+## 2.GTA6 PC端运行实验项目:VIctory 13.2k⭐
+![](https://discoverhub.cn/image/product/20261130/ccacf2a5-f292-4241-81af-3eb29c66fc59.jpg)
 - **产品地址**：[https://github.com/Marvisak/VIctory](https://discoverhub.cn/product/detail/01M87WK8CMN9X3CQNS7CCSFKTY)
-- **产品介绍**：An attempt at running GTA VI on PC
+- **产品介绍**：实验性项目，探索将GTA VI移植到Windows PC运行，属于社区逆向研究工程，不含游戏本体文件。
+- **产品分类**：[[游戏平台](https://discoverhub.cn/category/01KH3Y7WG8HCJJHSG1RS9CM927)] [[开发工具](https://discoverhub.cn/category/01KH3ET0G8Z6J3NWA3660TBZ5Z)] [[游戏引擎](https://discoverhub.cn/category/01HABEAFSX3M88RHDNW7VKJ0XV)] [[软件开发](https://discoverhub.cn/category/01HEA0TP66CP622JTPCJSHFCGX)] 
 - **产品外站**：[[github](https://github.com/Marvisak/VIctory)] 
 - **Github地址**：[https://github.com/Marvisak/VIctory](https://github.com/Marvisak/VIctory)
 - **Github数据**：star:**13.2k** watch:**270** fork:**2.2k** pr:**2.7k** issue:**645** release:**0**
@@ -69,7 +73,7 @@
 - **主要语言**：[C++](https://github.com/search?q=language:C++&type=repositories)
 - **开源时间**：2023-11-20
 ## 5.多语言项目Rust渐进迁移工具:rust-anything 10.1k⭐
-![](https://discoverhub.cn/image/product/20261123/47681db0-c607-4f6e-b969-b37f39bc43a9.png)
+![](https://discoverhub.cn/image/product/20261130/e8a616e1-61b3-4a90-9f8c-8eb216cfe415.jpg)
 - **产品地址**：[https://www.npmjs.com/package/rust-anything](https://discoverhub.cn/product/detail/01M7RE71HRHQN3VSK0Y1Y6YYA2)
 - **产品介绍**：支持TS、Python、C、Go等语言，逐模块把应用改写为Rust，对比原始行为，保障迁移前后逻辑一致。
 - **产品分类**：[[AI编程](https://discoverhub.cn/category/01KER5E4VMTMRZAKDVSD7KZC90)] [[开发工具](https://discoverhub.cn/category/01KH3ET0G8Z6J3NWA3660TBZ5Z)] [[Rust](https://discoverhub.cn/category/01H1NDCAQZV6WFK9Q5MRKYS35Q)] [[软件开发](https://discoverhub.cn/category/01HEA0TP66CP622JTPCJSHFCGX)] 
@@ -101,26 +105,32 @@
 - **近期趋势**：周增长: **982**⭐ (+12%)	 月增长: **2.3k**⭐ (+34%)
 - **主要语言**：[TypeScript](https://github.com/search?q=language:TypeScript&type=repositories)
 - **开源时间**：2026-06-12
-## 8.intel-one-mono 11.1k⭐
+## 8.Intel One Mono开源等宽字体:intel-one-mono 11.1k⭐
+![](https://discoverhub.cn/image/product/20261130/42d68624-d7e2-410f-a8cb-3e8fcdf51f90.jpg)
 - **产品地址**：[https://github.com/intel/intel-one-mono](https://discoverhub.cn/product/detail/01M8D4TMN747DRS13RPZR51A7V)
-- **产品介绍**：Intel One Mono font repository
+- **产品介绍**：英特尔开源编程等宽字体，适合代码阅读编写，开源发布，适配各类编辑器与开发终端环境。
+- **产品分类**：[[图像设计](https://discoverhub.cn/category/01KH0X8Y44XPMRHPK980M7AZVE)] [[开发工具](https://discoverhub.cn/category/01KH3ET0G8Z6J3NWA3660TBZ5Z)] [[UI设计](https://discoverhub.cn/category/01H24M52P98TC0SC0V3PN5NTFX)] [[软件开发](https://discoverhub.cn/category/01HEA0TP66CP622JTPCJSHFCGX)] 
 - **产品外站**：[[github](https://github.com/intel/intel-one-mono)] 
 - **Github地址**：[https://github.com/intel/intel-one-mono](https://github.com/intel/intel-one-mono)
 - **Github数据**：star:**11.1k** watch:**76** fork:**350** pr:**15** issue:**53** release:**6**
 - **近期趋势**：周增长: **792**⭐ (+7%)	 月增长: **879**⭐ (+8%)
 - **开源时间**：2023-04-12
-## 9.xnulinux 4.2k⭐
+## 9.Linux XNU可加载内核模块:xnulinux 4.2k⭐
+![](https://discoverhub.cn/image/product/20261130/ac34db50-15d0-4a88-afcf-b923985b8e74.jpg)
 - **产品地址**：[https://github.com/AFK-surf/xnulinux](https://discoverhub.cn/product/detail/01M87WKFARHA6XWDYAKW7W35AP)
-- **产品介绍**：XNU as a loadable kernel module inside Linux (macOS personality for arm64 Linux)
+- **产品介绍**：将XNU作为可加载内核模块运行于Linux，在ARM64架构Linux上提供macOS程序兼容运行环境。
+- **产品分类**：[[安全工具](https://discoverhub.cn/category/01KH0YHWVN33CX0RNEXSVDW9ZZ)] [[开发工具](https://discoverhub.cn/category/01KH3ET0G8Z6J3NWA3660TBZ5Z)] [[安全防护](https://discoverhub.cn/category/01KKXG5R7WPYAQSVDRQGG5WM6R)] [[嵌入式](https://discoverhub.cn/category/01HABT8B5NV45HF0B1AXM1RHGY)] 
 - **产品外站**：[[github](https://github.com/AFK-surf/xnulinux)] 
 - **Github地址**：[https://github.com/AFK-surf/xnulinux](https://github.com/AFK-surf/xnulinux)
 - **Github数据**：star:**4.2k** watch:**21** fork:**211** pr:**34** issue:**6** release:**0**
 - **近期趋势**： 周增长: **895**⭐	 月增长: **895**⭐
 - **主要语言**：[Objective-C++](https://github.com/search?q=language:Objective-C++&type=repositories)
 - **开源时间**：2026-11-20
-## 10.xcl 8.6k⭐
+## 10.Xbox Series Windows兼容层:xcl 8.6k⭐
+![](https://discoverhub.cn/image/product/20261130/7453998e-56f5-499d-a69c-5cc6b50c72e0.jpg)
 - **产品地址**：[https://discord.gg/xcl](https://discoverhub.cn/product/detail/01M87WKC62VKH6QTVPXV0N9MQP)
-- **产品介绍**：Xbox Series compatibility layer for Windows - runs console game code natively, reimplements the console system libraries and recompiles RDNA2 shaders to DXIL
+- **产品介绍**：Windows平台Xbox Series兼容层，重实现主机系统库，把RDNA2着色器转译为DXIL，原生运行主机游戏代码。
+- **产品分类**：[[游戏平台](https://discoverhub.cn/category/01KH3Y7WG8HCJJHSG1RS9CM927)] [[开发工具](https://discoverhub.cn/category/01KH3ET0G8Z6J3NWA3660TBZ5Z)] [[游戏引擎](https://discoverhub.cn/category/01HABEAFSX3M88RHDNW7VKJ0XV)] [[软件开发](https://discoverhub.cn/category/01HEA0TP66CP622JTPCJSHFCGX)] 
 - **产品外站**：[[github](https://github.com/xcl-dev/xcl)] 
 - **Github地址**：[https://github.com/xcl-dev/xcl](https://github.com/xcl-dev/xcl)
 - **Github数据**：star:**8.6k** watch:**114** fork:**1.2k** pr:**2.3k** issue:**416** release:**0**
@@ -136,38 +146,5 @@
 <center><span style="color: orangered">▲关注公众号"开源推荐官"，洞察Github开源社区动态</span><center>
 <br/>
 <center><span><img class="avatar-img " style="width:450px;height:250px;" src="http://photocdn.tv.sohu.com/img/q_mini/20250620/pic_org_bb5f9d1c-8551-4f8e-8719-b729a4e2e3e4.png" alt=""></span><center>
-��众号"开源推荐官"，洞察Github开源社区动态</span><center>
-<br/>
-<center><span><img class="avatar-img " style="width:450px;height:250px;" src="http://photocdn.tv.sohu.com/img/q_mini/20250620/pic_org_bb5f9d1c-8551-4f8e-8719-b729a4e2e3e4.png" alt=""></span><center>
-分类**：[[开发工具](https://discoverhub.cn/category/01KH3ET0G8Z6J3NWA3660TBZ5Z)] [[工具与技能](https://discoverhub.cn/category/01KH3BSD8ZA385YR7B61S9KVQQ)] [[开发者工具](https://discoverhub.cn/category/01KH3EYBFZQCNH7QCKD46Z31QS)] [[编程助手](https://discoverhub.cn/category/01KF164G8S4BGCH5G8Y0GA48P0)] 
-- **产品外站**：[[github](https://github.com/unclebob/ub-mode)] 
-- **Github地址**：[https://github.com/unclebob/ub-mode](https://github.com/unclebob/ub-mode)
-- **Github数据**：star:**8.6k** watch:**69** fork:**492** pr:**9** issue:**9** release:**0**
-- **近期趋势**：周增长: **636**⭐ (+7%)	 月增长: **6.4k**⭐
-- **开源时间**：2026-10-26
-
----
-## 更多Github开源项目,请关注微信&公众号
-
-<center><span style="color: orangered">欢迎添加微信好友共同学习进步，微信号：open_github</center>
-<br/>
-<center><span style="color: orangered">▲关注公众号"开源推荐官"，洞察Github开源社区动态</span><center>
-<br/>
-<center><span><img class="avatar-img " style="width:450px;height:250px;" src="http://photocdn.tv.sohu.com/img/q_mini/20250620/pic_org_bb5f9d1c-8551-4f8e-8719-b729a4e2e3e4.png" alt=""></span><center>
-V4080Y6K34)] 
-- **产品外站**：[[github](https://github.com/patch-gg/pixelfx)] 
-- **Github地址**：[https://github.com/patch-gg/pixelfx](https://github.com/patch-gg/pixelfx)
-- **Github数据**：star:**8.9k** watch:**26** fork:**1.2k** pr:**10** issue:**9** release:**0**
-- **近期趋势**：周增长: **1.9k**⭐ (+27%)	 月增长: **6.3k**⭐
-- **主要语言**：[JavaScript](https://github.com/search?q=language:JavaScript&type=repositories)
-- **开源时间**：2026-10-30
-
----
-## 更多Github开源项目,请关注微信&公众号
-
-<center><span style="color: orangered">欢迎添加微信好友共同学习进步，微信号：open_github</center>
-<br/>
-<center><span style="color: orangered">▲关注公众号"开源推荐官"，洞察Github开源社区动态</span><center>
-<br/>
-<center><span><img class="avatar-img " style="width:450px;height:250px;" src="http://photocdn.tv.sohu.com/img/q_mini/20250620/pic_org_bb5f9d1c-8551-4f8e-8719-b729a4e2e3e4.png" alt=""></span><center>
+719-b729a4e2e3e4.png" alt=""></span><center>
 th:450px;height:250px;" src="http://photocdn.tv.sohu.com/img/q_mini/20250620/pic_org_bb5f9d1c-8551-4f8e-8719-b729a4e2e3e4.png" alt=""></span><center>
