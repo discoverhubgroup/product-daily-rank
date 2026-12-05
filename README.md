@@ -138,35 +138,3 @@
 <center><span style="color: orangered">▲关注公众号"开源推荐官"，洞察Github开源社区动态</span><center>
 <br/>
 <center><span><img class="avatar-img " style="width:450px;height:250px;" src="http://photocdn.tv.sohu.com/img/q_mini/20250620/pic_org_bb5f9d1c-8551-4f8e-8719-b729a4e2e3e4.png" alt=""></span><center>
-(https://discoverhub.cn/category/01KH3ET0G8Z6J3NWA3660TBZ5Z)] [[Rust](https://discoverhub.cn/category/01H1NDCAQZV6WFK9Q5MRKYS35Q)] [[软件开发](https://discoverhub.cn/category/01HEA0TP66CP622JTPCJSHFCGX)] 
-- **产品外站**：[[github](https://github.com/EL4CTEO/fast-anything)] 
-- **Github地址**：[https://github.com/EL4CTEO/fast-anything](https://github.com/EL4CTEO/fast-anything)
-- **Github数据**：star:**5.7k** watch:**14** fork:**451** pr:**108** issue:**94** release:**24**
-- **近期趋势**：周增长: **2.6k**⭐ (+85%)	 月增长: **2.6k**⭐
-- **主要语言**：[Rust](https://github.com/search?q=language:Rust&type=repositories)
-- **开源时间**：2026-11-21
-
----
-## 更多Github开源项目,请关注微信&公众号
-
-<center><span style="color: orangered">欢迎添加微信好友共同学习进步，微信号：open_github</center>
-<br/>
-<center><span style="color: orangered">▲关注公众号"开源推荐官"，洞察Github开源社区动态</span><center>
-<br/>
-<center><span><img class="avatar-img " style="width:450px;height:250px;" src="http://photocdn.tv.sohu.com/img/q_mini/20250620/pic_org_bb5f9d1c-8551-4f8e-8719-b729a4e2e3e4.png" alt=""></span><center>
-https://github.com/EL4CTEO/fast-anything)] 
-- **Github地址**：[https://github.com/EL4CTEO/fast-anything](https://github.com/EL4CTEO/fast-anything)
-- **Github数据**：star:**5.3k** watch:**12** fork:**400** pr:**105** issue:**89** release:**23**
-- **近期趋势**： 周增长: **2.2k**⭐	 月增长: **2.2k**⭐
-- **主要语言**：[Rust](https://github.com/search?q=language:Rust&type=repositories)
-- **开源时间**：2026-11-21
-
----
-## 更多Github开源项目,请关注微信&公众号
-
-<center><span style="color: orangered">欢迎添加微信好友共同学习进步，微信号：open_github</center>
-<br/>
-<center><span style="color: orangered">▲关注公众号"开源推荐官"，洞察Github开源社区动态</span><center>
-<br/>
-<center><span><img class="avatar-img " style="width:450px;height:250px;" src="http://photocdn.tv.sohu.com/img/q_mini/20250620/pic_org_bb5f9d1c-8551-4f8e-8719-b729a4e2e3e4.png" alt=""></span><center>
- src="http://photocdn.tv.sohu.com/img/q_mini/20250620/pic_org_bb5f9d1c-8551-4f8e-8719-b729a4e2e3e4.png" alt=""></span><center>
